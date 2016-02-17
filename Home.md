@@ -5,3 +5,5 @@ outlines the prerequisites for deploying the predictive maintenance preconfigure
 
 - [[Cloud deployment]]
 describes building and deploying the predictive maintenance preconfigured solution fully on Azure.
+
+- [[Tutorial: modify the Remaining Useful Life [Predictive Exp.] ]] is a short walk through on modifying the Azure ML model slightly and making appropriate modifications to accommodate this. 
